@@ -1,5 +1,7 @@
 # 新云算力资金图谱
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
 第六版，2026-10-21 更新。交互式展示 AI 基础设施中的资本方、模型公司、云巨头、新云、机房房东与芯片设备商之间的关系。
 
 包含 189 个主体、634 条生效关系和 210 条更正记录。关系区分金额性质、状态、同一事件、同一项目与来源类型；金额可能属于不同口径，不应直接相加。
@@ -21,3 +23,7 @@
 ## 更新方式
 
 重新生成发布页面与五张表，将页面以 `index.html` 命名，替换本仓库对应文件后提交到 `main`。GitHub Pages 从 `main` 分支根目录发布。
+
+## 许可证
+
+本项目采用 [MIT + NO CLAUDE License (`MITNC-1.0`)](LICENSE) 协议发布，详情见 [LICENSE](LICENSE) 与 [the-shop/mitnc](https://github.com/the-shop/mitnc)。
